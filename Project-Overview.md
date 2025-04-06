@@ -1,8 +1,8 @@
 # Overview:
-## Project Title: Real-Time Accelerometer Data Access via /dev/accel Character Device
+## Project Title: Accelerometer Character Device Driver
 
 ## Overview:
-This project aims to develop a Linux kernel character device driver to interface with an I2C-based accelerometer sensor, enabling real-time access to 3-axis acceleration data. The driver will expose a custom device node, /dev/accel, providing user-space applications with efficient and flexible access to motion data via standard file operations like read(), mmap(), and ioctl().
+Real-Time Accelerometer Data Access via /dev/accel Character Device aims to develop a Linux kernel character device driver to interface with an I2C-based accelerometer sensor, enabling real-time access to 3-axis acceleration data. The driver will expose a custom device node, /dev/accel, providing user-space applications with efficient and flexible access to motion data via standard file operations like read(), mmap(), and ioctl().
 
 ## Goals:
 Create a Character Device Driver that interfaces with an I2C accelerometer from kernel space.
@@ -38,13 +38,14 @@ I2C Sensor Data Retrieval: I2C Bus on RPi will be used to fetch data from the se
 N/A
 
 # Source Code Organization : 
-Buildroot Repository and Application code will both be hosted at https://github.com/cu-ecen-aeld/final-project-IyonaLynn
+[Buildroot Repository](https://github.com/cu-ecen-aeld/final-project-IyonaLynn)
+[Application Code Repository](https://github.com/IyonaLynn/final-project-assignment-accelerometer_char_dev_driver)
 
 # Group Overview : 
-Solo Project
+N/A
 
 ## Team project members: 
 Iyona Lynn Noronha
 
 # Schedule Page : 
-https://github.com/users/IyonaLynn/projects/2/views/1
+[Project Schedule](https://github.com/users/IyonaLynn/projects/2/views/1)
