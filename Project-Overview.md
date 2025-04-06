@@ -1,40 +1,35 @@
 # Overview:
-Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
+Add your project overview, including goals and motivation. 
+## Block diagram showing all hardware components and interactions:
+
 
 # Target Build System :
-
-Mention whether you plan to use buildroot or Yocto.
+Custom Linux image built using Buildroot
 
 # Hardware Platform : 
-Mention hardware platform you plan to use. Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
-
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+The project uses Raspberry Pi 4 Model B as the primary hardware platform.
+I will use my personal RPi board for the project.
 
 # Open Source Projects Used : 
-Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+Not yet confirmed on sources
 
 # Previously Discussed Content : 
-Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+Buildroot - Knowledge from previous assignments on building custom Linux images for embedded devices
 
-# New Content : Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+# New Content : 
+I2C Sensor Data Retrieval: I2C Bus on RPi will be used to fetch data from the sensor
 
 # Shared Material : 
-Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+N/A
 
 # Source Code Organization : 
-Modify the content below:
-
-Buildroot or Yocto Repository will be hosted at [TBD]
-
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
+Buildroot Repository and Application code will both be hosted at https://github.com/cu-ecen-aeld/final-project-IyonaLynn
 
 # Group Overview : 
-Fill in this section for group projects, delete it for individual projects
+Solo Project
 
-# Team project members: : 
-list members. List high level role in the project for each member
+## Team project members: 
+Iyona Lynn Noronha
 
 # Schedule Page : 
-Include link to shared schedule wiki page below.
+https://github.com/users/IyonaLynn/projects/1/views/1
