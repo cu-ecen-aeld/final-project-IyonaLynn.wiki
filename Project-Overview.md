@@ -47,4 +47,4 @@ Solo Project
 Iyona Lynn Noronha
 
 # Schedule Page : 
-https://github.com/users/IyonaLynn/projects/1/views/1
+https://github.com/users/IyonaLynn/projects/2/views/1
