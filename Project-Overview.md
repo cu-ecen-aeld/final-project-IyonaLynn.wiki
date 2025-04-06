@@ -39,6 +39,7 @@ N/A
 
 # Source Code Organization : 
 [Buildroot Repository](https://github.com/cu-ecen-aeld/final-project-IyonaLynn)
+
 [Application Code Repository](https://github.com/IyonaLynn/final-project-assignment-accelerometer_char_dev_driver)
 
 # Group Overview : 
