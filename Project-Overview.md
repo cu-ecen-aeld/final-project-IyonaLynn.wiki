@@ -6,12 +6,12 @@ Real-Time Accelerometer Data Access via /dev/accel Character Device aims to deve
 To extend interactivity and system integration, the project also includes a GPIO-connected LED, which reflects tilt or motion conditions based on acceleration data, and a GPIO button that allows users to enable or disable sampling dynamically. These GPIO additions demonstrate real-world sensor-actuator interactions and event-driven control within the kernel.
 
 ## Goals:
-Create a Character Device Driver that interfaces with an I2C accelerometer from kernel space.
-Expose Acceleration Data via /dev/accel using:
+#### Create a Character Device Driver that interfaces with an I2C accelerometer from kernel space.
+#### Expose Acceleration Data via /dev/accel using:
 read() for polling current X, Y, Z values.
 mmap() for fast, continuous streaming access.
 ioctl() for configuration operations like setting data rates, thresholds, or filtering modes.
-Implement GPIO-Based Features:
+#### Implement GPIO-Based Features:
 Control an LED connected to a GPIO pin that turns on or blinks when tilt exceeds a set threshold.
 Use a GPIO button to toggle data sampling, enabling user interaction with the sensor system from hardware.
 
