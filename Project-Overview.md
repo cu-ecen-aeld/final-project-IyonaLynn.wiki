@@ -1,19 +1,23 @@
 # Overview:
-## Project Title: Accelerometer Character Device Driver
+## Project Title: Accelerometer Character Device Driver with GPIO-Based Tilt Indication and Sampling Control
 
 ## Overview:
 Real-Time Accelerometer Data Access via /dev/accel Character Device aims to develop a Linux kernel character device driver to interface with an I2C-based accelerometer sensor, enabling real-time access to 3-axis acceleration data. The driver will expose a custom device node, /dev/accel, providing user-space applications with efficient and flexible access to motion data via standard file operations like read(), mmap(), and ioctl().
+To extend interactivity and system integration, the project also includes a GPIO-connected LED, which reflects tilt or motion conditions based on acceleration data, and a GPIO button that allows users to enable or disable sampling dynamically. These GPIO additions demonstrate real-world sensor-actuator interactions and event-driven control within the kernel.
 
 ## Goals:
-Create a Character Device Driver that interfaces with an I2C accelerometer from kernel space.
-Expose Acceleration Data via /dev/accel using:
-read() for simple polling of current X, Y, Z values.
+### Create a Character Device Driver that interfaces with an I2C accelerometer from kernel space.
+### Expose Acceleration Data via /dev/accel using:
+read() for polling current X, Y, Z values.
 mmap() for fast, continuous streaming access.
 ioctl() for configuration operations like setting data rates, thresholds, or filtering modes.
+### Implement GPIO-Based Features:
+Control an LED connected to a GPIO pin that turns on or blinks when tilt exceeds a set threshold.
+Use a GPIO button to toggle data sampling, enabling user interaction with the sensor system from hardware.
 
 ## Motivation:
-Accessing sensor data efficiently and robustly is critical in embedded systems for applications such as motion detection, gesture recognition, or vibration monitoring. This project integrates key AESD concepts—character device drivers, memory-mapped I/O, and IOCTL interfaces—to build a reusable driver infrastructure. By interfacing directly with hardware from kernel space and exposing data to user space in a standard Linux manner, this project reinforces a deep understanding of kernel programming, device file operations, and I2C communication.
-This project also opens avenues for performance optimization (e.g., mmap() over read()), showcasing trade-offs between simplicity and throughput, which are vital in real-time and resource-constrained embedded systems.
+Accessing sensor data efficiently and robustly is critical in embedded systems for applications such as motion detection, gesture recognition, or vibration monitoring. This project integrates key AESD concepts—character device drivers, memory-mapped I/O, and IOCTL interfaces—while also demonstrating practical hardware interaction using GPIOs.
+The addition of real-time GPIO outputs and inputs shows how embedded Linux systems bridge the physical world (motion, buttons, LEDs) with software control and data access. This enhances the learning experience by combining kernel-space hardware communication, event-driven design, and interactive debugging—all essential skills for embedded systems engineers. It also provides a complete embedded feedback loop: sensor → driver → actuator, and user input → driver control.
 
 ## Block diagram showing all hardware components and interactions:
 ![image](https://github.com/user-attachments/assets/ef7139a8-aca8-4df5-b1f1-6edeeb4a8957)
