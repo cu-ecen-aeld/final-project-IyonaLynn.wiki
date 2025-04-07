@@ -20,7 +20,7 @@ Accessing sensor data efficiently and robustly is critical in embedded systems f
 The addition of real-time GPIO outputs and inputs shows how embedded Linux systems bridge the physical world (motion, buttons, LEDs) with software control and data access. This enhances the learning experience by combining kernel-space hardware communication, event-driven design, and interactive debugging—all essential skills for embedded systems engineers. It also provides a complete embedded feedback loop: sensor → driver → actuator, and user input → driver control.
 
 ## Block diagram showing all hardware components and interactions:
-![image](https://github.com/user-attachments/assets/33a27d1a-7c5f-4308-b1dd-94a48603078a)
+![image](https://github.com/user-attachments/assets/5ae9f995-6767-4c7e-94b6-63861a69740c)
 
 # Target Build System :
 Custom Linux image built using Buildroot
@@ -36,7 +36,8 @@ Not yet confirmed on sources
 Buildroot - Knowledge from previous assignments on building custom Linux images for embedded devices
 
 # New Content : 
-I2C Sensor Data Retrieval: I2C Bus on RPi will be used to fetch data from the sensor
+I2C Sensor Data: I2C Bus on RPi will be used to fetch data from the sensor and to send data to it.
+GPIO control: To input and output data
 
 # Shared Material : 
 N/A
