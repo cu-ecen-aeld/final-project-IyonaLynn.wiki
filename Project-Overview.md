@@ -6,12 +6,12 @@ Real-Time Accelerometer Data Access via /dev/accel Character Device aims to deve
 To extend interactivity and system integration, the project also includes a GPIO-connected LED, which reflects tilt or motion conditions based on acceleration data, and a GPIO button that allows users to enable or disable sampling dynamically. These GPIO additions demonstrate real-world sensor-actuator interactions and event-driven control within the kernel.
 
 ## Goals:
-### Create a Character Device Driver that interfaces with an I2C accelerometer from kernel space.
-### Expose Acceleration Data via /dev/accel using:
+Create a Character Device Driver that interfaces with an I2C accelerometer from kernel space.
+Expose Acceleration Data via /dev/accel using:
 read() for polling current X, Y, Z values.
 mmap() for fast, continuous streaming access.
 ioctl() for configuration operations like setting data rates, thresholds, or filtering modes.
-### Implement GPIO-Based Features:
+Implement GPIO-Based Features:
 Control an LED connected to a GPIO pin that turns on or blinks when tilt exceeds a set threshold.
 Use a GPIO button to toggle data sampling, enabling user interaction with the sensor system from hardware.
 
@@ -20,7 +20,7 @@ Accessing sensor data efficiently and robustly is critical in embedded systems f
 The addition of real-time GPIO outputs and inputs shows how embedded Linux systems bridge the physical world (motion, buttons, LEDs) with software control and data access. This enhances the learning experience by combining kernel-space hardware communication, event-driven design, and interactive debugging—all essential skills for embedded systems engineers. It also provides a complete embedded feedback loop: sensor → driver → actuator, and user input → driver control.
 
 ## Block diagram showing all hardware components and interactions:
-![image](https://github.com/user-attachments/assets/ef7139a8-aca8-4df5-b1f1-6edeeb4a8957)
+![image](https://github.com/user-attachments/assets/33a27d1a-7c5f-4308-b1dd-94a48603078a)
 
 # Target Build System :
 Custom Linux image built using Buildroot
