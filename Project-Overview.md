@@ -30,7 +30,7 @@ The project uses Raspberry Pi 4 Model B as the primary hardware platform.
 I will use my personal RPi board for the project.
 
 # Open Source Projects Used : 
-Not yet confirmed on sources
+Libgpiod: Referred https://github.com/brgl/libgpiod/tree/master/tools
 
 # Previously Discussed Content : 
 Buildroot - Knowledge from previous assignments on building custom Linux images for embedded devices
