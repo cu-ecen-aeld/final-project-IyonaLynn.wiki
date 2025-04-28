@@ -19,7 +19,7 @@ Use a GPIO button to toggle data sampling, enabling user interaction with the se
 Accessing sensor data efficiently and robustly is critical in embedded systems for applications such as motion detection, gesture recognition, or vibration monitoring. This project integrates key AESD concepts—character device drivers, memory-mapped I/O, and IOCTL interfaces—while also demonstrating practical hardware interaction using GPIOs.
 The addition of real-time GPIO outputs and inputs shows how embedded Linux systems bridge the physical world (motion, buttons, LEDs) with software control and data access. This enhances the learning experience by combining kernel-space hardware communication, event-driven design, and interactive debugging—all essential skills for embedded systems engineers. It also provides a complete embedded feedback loop: sensor → driver → actuator, and user input → driver control.
 
-## Block diagram showing all hardware components and interactions:
+## Block diagram showing all hardware components and interactions:(Used LSM9DS1 instead of BMA400)
 ![image](https://github.com/user-attachments/assets/5ae9f995-6767-4c7e-94b6-63861a69740c)
 
 # Target Build System :
