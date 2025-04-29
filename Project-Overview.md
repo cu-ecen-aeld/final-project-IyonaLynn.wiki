@@ -31,6 +31,10 @@ I will use my personal RPi board for the project.
 
 # Open Source Projects Used : 
 Libgpiod: Referred https://github.com/brgl/libgpiod/tree/master/tools
+          https://www.ics.com/blog/gpio-programming-exploring-libgpiod-library
+          https://stackoverflow.com/questions/77222869/how-to-gracefully-cancel-gpiod-line-event-wait
+Linux I2c: https://docs.kernel.org/i2c/dev-interface.html
+Misc: https://github.com/torvalds/linux/blob/master/include/linux/miscdevice.h
 
 # Previously Discussed Content : 
 Buildroot - Knowledge from previous assignments on building custom Linux images for embedded devices
