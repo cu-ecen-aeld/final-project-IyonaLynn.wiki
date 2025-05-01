@@ -26,7 +26,7 @@ I²C Communication Reliability: Ensuring stable register reads/writes under vary
 Buildroot Integration: Customizing the Buildroot environment to include the kernel module, device tree overlays, and user-space utilities in a single reproducible image.
 
 # Lessons Learned
-###Key insights gained through the project:
+### Key insights gained through the project:
 
 GPIO Control in Kernel Space: Understanding how to register, manage, and respond to GPIO interrupts for both inputs (button) and outputs (LED) within a module.
 
