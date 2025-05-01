@@ -15,6 +15,15 @@ ioctl() for configuration operations like setting data rates, thresholds, or fil
 Control an LED connected to a GPIO pin that turns on or blinks when tilt exceeds a set threshold.
 Use a GPIO button to toggle data sampling, enabling user interaction with the sensor system from hardware.
 
+## Working Status:
+I²C communication with LSM9DS1 (read/write registers, data retrieval).
+GPIO output (LED toggling on tilt threshold).
+GPIO input (button press to start/stop sampling).
+
+## Next Steps:
+Implement and test mmap() streaming and ioctl() commands for runtime configuration.
+Develop user-space demo application to showcase all features.
+
 ## Motivation:
 Accessing sensor data efficiently and robustly is critical in embedded systems for applications such as motion detection, gesture recognition, or vibration monitoring. This project integrates key AESD concepts—character device drivers, memory-mapped I/O, and IOCTL interfaces—while also demonstrating practical hardware interaction using GPIOs.
 The addition of real-time GPIO outputs and inputs shows how embedded Linux systems bridge the physical world (motion, buttons, LEDs) with software control and data access. This enhances the learning experience by combining kernel-space hardware communication, event-driven design, and interactive debugging—all essential skills for embedded systems engineers. It also provides a complete embedded feedback loop: sensor → driver → actuator, and user input → driver control.
