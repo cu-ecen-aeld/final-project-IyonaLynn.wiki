@@ -17,11 +17,14 @@ Use a GPIO button to toggle data sampling, enabling user interaction with the se
 
 ## Working Status:
 I²C communication with LSM9DS1 (read/write registers, data retrieval).
+
 GPIO output (LED toggling on tilt threshold).
+
 GPIO input (button press to start/stop sampling).
 
 ## Next Steps:
 Implement and test mmap() streaming and ioctl() commands for runtime configuration.
+
 Develop user-space demo application to showcase all features.
 
 ## Motivation:
