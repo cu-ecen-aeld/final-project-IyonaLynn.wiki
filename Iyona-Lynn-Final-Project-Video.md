@@ -5,7 +5,7 @@ I implemented a robust I²C interface to the LSM9DS1 accelerometer initializing 
 See 
 
 ## The video demonstrates:
-The video walkthrough highlights these key steps:
+### The video walkthrough highlights these key steps:
 
 Driver Initialization: Building and loading the custom module on the Raspberry Pi.
 
@@ -19,14 +19,14 @@ Push-button control to enable or disable sensor sampling on demand.
 
 
 # Challenges
-During implementation, the most difficult technical challenges included:
+### During implementation, the most difficult technical challenges included:
 
 I²C Communication Reliability: Ensuring stable register reads/writes under varying bus speeds and handling transient ACK/NACK conditions.
 
 Buildroot Integration: Customizing the Buildroot environment to include the kernel module, device tree overlays, and user-space utilities in a single reproducible image.
 
 # Lessons Learned
-Key insights gained through the project:
+###Key insights gained through the project:
 
 GPIO Control in Kernel Space: Understanding how to register, manage, and respond to GPIO interrupts for both inputs (button) and outputs (LED) within a module.
 
