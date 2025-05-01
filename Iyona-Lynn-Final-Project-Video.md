@@ -2,7 +2,7 @@
 I implemented a robust I²C interface to the LSM9DS1 accelerometer initializing the bus, reading and writing its control and data registers, and reliably retrieving raw X/Y/Z data at runtime. Building on that foundation, I added a GPIO‐driven LED output, the kernel module toggles the LED to provide immediate, visible feedback. I also wired in a GPIO push-button as an input device: pressing the button from userspace triggers an interrupt in the driver, allowing me to control the LED behavior interactively.
 
 # Video Outline
-See 
+See [Video here](https://youtu.be/-DnaxWBTBOU)
 
 ## The video demonstrates:
 ### The video walkthrough highlights these key steps:
